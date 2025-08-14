@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["file:///Applications/XAMPP/xamppfiles/etc/Estaciones_Carga_FrontEnd/src/app/layout.tsx"],"sourcesContent":["import './globals.css';\nimport type { Metadata } from 'next';\n\nexport const metadata: Metadata = {\n  title: 'Estaciones de Carga',\n  description: 'Gestión de estaciones de carga eléctricas',\n};\n\nexport default function RootLayout({ children }: { children: React.ReactNode }) {\n  return (\n    <html lang=\"es\">\n      <body className=\"bg-gray-50 text-gray-900 font-sans\">\n        <main className=\"min-h-screen px-4\">{children}</main>\n      </body>\n    </html>\n  );\n}"],"names":[],"mappings":";;;;;;;AAGO,MAAM,WAAqB;IAChC,OAAO;IACP,aAAa;AACf;AAEe,SAAS,WAAW,EAAE,QAAQ,EAAiC;IAC5E,qBACE,8OAAC;QAAK,MAAK;kBACT,cAAA,8OAAC;YAAK,WAAU;sBACd,cAAA,8OAAC;gBAAK,WAAU;0BAAqB;;;;;;;;;;;;;;;;AAI7C","debugId":null}},
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///Applications/XAMPP/xamppfiles/etc/Estaciones_Carga_FrontEnd/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0],"debugId":null}}]
+}

@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Personalización opcional */
+body {
+  @apply bg-olive text-gray-900;
+}
